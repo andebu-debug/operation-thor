@@ -6,3 +6,8 @@ V26: dagens økt får grønn FERDIG I DAG-markering og knappen FERDIG – SE ØK
 
 V27: Klikk kalenderdato -> Planlegg eller Start ny økt. Start setter i gang en varig veggklokkebasert timer; avslutning lagrer tid, og statistikk viser timer/minutter per valgt periode. Planlagte ukedagsøkter åpner THOR-programmet, andre datoer starter egen økt med øvelsesvelger. Tidslogg beholdes ved reload. Tid og loggede styrkesett er separate datasett.
 Ved retur til appen: aktiv timer vises som Fortsett-knapp på forsiden. Timer bruker klokkeslett og fortsetter ved skjermlås eller oppdatering av siden.
+
+V28: tredje kalendervalg «Se økter denne dagen» med planlagte THOR-øvelser, loggede kg/reps, egendefinerte økter, registrert tid og løping. Viser tommelding hvis ingenting er registrert.
+V28: kalenderen viser valgte datoens treningskort under månedsvisningen, status med grønn hake og snarvei til planlegg/start. Inspirert av StrengthLog-kalender, men original kode/design.
+
+V29: klebrig ukestripe øverst i dagsvisning og valgt kalenderdag. Viser korrekt programuke og mandag-søndag for valgt dato, med klikkbare dager.
