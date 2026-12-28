@@ -3,3 +3,5 @@
 Last opp og erstatt `index.html`, `manifest.webmanifest` og `sw.js` i samme GitHub Pages-repository. Ikke slett nettleserdata eller avinstaller appen før sikkerhetskopi.
 
 V8 beholder programbibliotek, treningslogg, avhuking, inspirerende rapport, egne øvelser, ekstra/færre sett, favoritter og 4-ukers calisthenics-mal. V8 forsøker å hente gamle loggoppføringer fra V4-nøkkelen `thor-log-v1` ved første oppstart. Dette krever samme origin/nettleser og at data fortsatt finnes. Original V4-lagring endres ikke. V8 bruker fortsatt en innebygd calisthenics-mal, ikke ekte AI-chat.
+
+V9: forhåndsvisning av hele programmet før aktivering, med estimert økttid per dag inkludert oppvarming, settpauser og øvelsesbytter.
