@@ -19,3 +19,5 @@ V31: Fjernet hele den ekstra ukesmenyen fra kalenderens dagsdetaljer og trenings
 V32: Ukeslinje kun inne i valgt treningsdag, med riktig uke, klikkbare dager og uten motivasjonstekst. Ingen ekstra linje under kalenderens dagkort.
 
 V33: Slett egne planlagte økter, registrerte sett fra programøkt, tidsregistreringer og løpeøkter via kalenderens dagsdetaljer. Bekreftelse før sletting. Fast programmal beholdes.
+
+V34: Kalender > velg dag > Vis økter: legg til treningstid manuelt i minutter, eller endre varighet for eksisterende tidsregistrering. Oppdaterer statistikk; bevarer øvelsesloggen.
