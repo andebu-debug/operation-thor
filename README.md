@@ -13,3 +13,5 @@ V11: eget øvelsesbibliotek med over 50 engelske øvelsesnavn, originale komplet
 V12: Muscle & Fitness lagt til som inspirasjonskilde; egen bodybuilding-mal med seks øvelser per hovedøkt og prioritert skulder/arm-dag. Flere core-, skulder- og armøvelser i biblioteket. Kilde: https://www.muscleandfitness.com/ (ikke kopiert innhold).
 
 V13: Tungt-avhuking per sett, bekreftelse på lagring og eksplisitt anbefalt kg neste gang per øvelse. Tungt hindrer økning; under nedre repmål reduserer anbefaling. Trenings-/mat-/restitusjonsinformasjon. Eksisterende lokal lagring videreføres.
+
+V14: PB-seksjon med tidligere oppgitte 1RM og beste loggede sett. Automatisk vurdering av store vektøkninger (>15 %), høye reps, tunge sett og svært mange øvelser. Anbefaling for neste gang tar utgangspunkt i manuelt registrert arbeidsvekt og faktiske repetisjoner. Alle data lagres i samme lokale V6+ struktur; V4-migrering beholdes.
