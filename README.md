@@ -11,3 +11,5 @@ V28: tredje kalendervalg «Se økter denne dagen» med planlagte THOR-øvelser, 
 V28: kalenderen viser valgte datoens treningskort under månedsvisningen, status med grønn hake og snarvei til planlegg/start. Inspirert av StrengthLog-kalender, men original kode/design.
 
 V29: klebrig ukestripe øverst i dagsvisning og valgt kalenderdag. Viser korrekt programuke og mandag-søndag for valgt dato, med klikkbare dager.
+
+V30: Fjernet gjentatt motivasjonstekst fra ukeslinjen i dags- og kalendervisning. Beholder uke/programnavn og alle klikkbare dager.
