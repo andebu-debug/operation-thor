@@ -1,19 +1,25 @@
-# OPERATION THOR V8 – oppdatering uten å miste historikken
+# OPERATION THOR – bildeguider V16-tillegg
 
-Last opp og erstatt `index.html`, `manifest.webmanifest` og `sw.js` i samme GitHub Pages-repository. Ikke slett nettleserdata eller avinstaller appen før sikkerhetskopi.
+Dette er et tillegg til eksisterende THOR-app, ikke en erstatning for appen. Filen `thor-guides.js` inneholder 60 engelske øvelsesnavn, norske beskrivelser, og originale SVG-tegninger for alle 60 øvelser. Illustrasjonene er **skjematiske**, ikke fotografier eller profesjonell teknikkvurdering.
 
-V8 beholder programbibliotek, treningslogg, avhuking, inspirerende rapport, egne øvelser, ekstra/færre sett, favoritter og 4-ukers calisthenics-mal. V8 forsøker å hente gamle loggoppføringer fra V4-nøkkelen `thor-log-v1` ved første oppstart. Dette krever samme origin/nettleser og at data fortsatt finnes. Original V4-lagring endres ikke. V8 bruker fortsatt en innebygd calisthenics-mal, ikke ekte AI-chat.
+## Installering på den eksisterende GitHub Pages-appen
 
-V9: forhåndsvisning av hele programmet før aktivering, med estimert økttid per dag inkludert oppvarming, settpauser og øvelsesbytter.
+1. Eksporter treningsloggen fra den eksisterende THOR-appen først. Behold sikkerhetskopien.
+2. Behold ALLE filene fra den eksisterende V16. Ikke slett, reset eller erstatt `index.html` med en ny app.
+3. Last opp `thor-guides.js` til samme mappe som den eksisterende `index.html`.
+4. Åpne din nåværende `index.html` og legg følgende linje rett før `</body>`:
 
-V10: fire originale programmaler inspirert av kategorier hos muscleandstrength.com/workout-routines, med valg av 4–12 uker og forhåndsvisning. Ingen scraping, kopiering eller AI-backend. Tidligere lagring beholdes.
+   `<script src="./thor-guides.js" defer></script>`
 
-V11: eget øvelsesbibliotek med over 50 engelske øvelsesnavn, originale komplette maler med vanligvis 5–6 øvelser per økt. Inspirasjonskilder: Muscle & Strength, Lift Vault, PureGym, Anytime Fitness, Gymshark, Darebee og Workoutgen. Ingen nettsidetekst eller tredjepartsprogrammer er kopiert.
+5. Commit begge endringene på GitHub. Etter GitHub Pages-publisering: oppdater siden i nettleseren. Hvis PWA har en cache som ikke slipper gjennom den nye JS-filen, må service-workerens *precache-liste* oppdateres på en måte som passer den aktuelle V16-koden (vanligvis legg til `./thor-guides.js` og bump cache-versjon). **Ikke slett nettleserdata eller avinstaller appen.**
+6. Klikk på det lille `ⓘ` som settes inn etter et gjenkjent øvelsesnavn. Tegning med start-/sluttposisjon og norsk veiledning vises inne i appen, også offline så lenge JS-filen er cachet.
 
-V12: Muscle & Fitness lagt til som inspirasjonskilde; egen bodybuilding-mal med seks øvelser per hovedøkt og prioritert skulder/arm-dag. Flere core-, skulder- og armøvelser i biblioteket. Kilde: https://www.muscleandfitness.com/ (ikke kopiert innhold).
+Hvis appen bruker andre øvelsesnavn enn de som står i biblioteket, blir de ikke automatisk annotert. Du kan da åpne guiden eksplisitt via `THOR_GUIDES.open('Barbell Bench Press')` i eksisterende kode, eller legge inn alias til den aktuelle øvelsen. Ikke finn på et bilde som viser feil øvelse.
 
-V13: Tungt-avhuking per sett, bekreftelse på lagring og eksplisitt anbefalt kg neste gang per øvelse. Tungt hindrer økning; under nedre repmål reduserer anbefaling. Trenings-/mat-/restitusjonsinformasjon. Eksisterende lokal lagring videreføres.
+## Viktig om historikk
 
-V14: PB-seksjon med tidligere oppgitte 1RM og beste loggede sett. Automatisk vurdering av store vektøkninger (>15 %), høye reps, tunge sett og svært mange øvelser. Anbefaling for neste gang tar utgangspunkt i manuelt registrert arbeidsvekt og faktiske repetisjoner. Alle data lagres i samme lokale V6+ struktur; V4-migrering beholdes.
+Tillegget **leser eller skriver ikke** `localStorage`, IndexedDB, cookies eller registrerte løft. Det oppretter kun et visuelt modalvindu og små `ⓘ`-knapper. Dermed er dette et risikobegrenset tillegg, men siden V16-kildekoden ikke var tilgjengelig her, er kompatibilitet med akkurat din V16-layout og eksisterende service worker ennå ikke verifisert.
 
-V15: THOR-kalender med oppstart 28.12.2026, fotball mandag/onsdag, styremøte 18.01.2027, norske helligdager i 2027, morgentrening, 4 faste + 1 valgfri. Tidligere V14-funksjoner og lagringsnøkler beholdes. Ingen oppdiktet alderspercentil.
+## Kilde og illustrasjoner
+
+Samtlige SVG-tegninger i `thor-guides.js` er originalt generert for dette tillegget. Ingen bilder kopieres fra Muscle & Strength, Muscle & Fitness eller free-exercise-db. Anatomien og bevegelsesbanene er forenklet for visuell orientering; følg beskrivelsene og en kvalifisert trener ved teknisk tvil.
