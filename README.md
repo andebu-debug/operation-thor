@@ -15,3 +15,5 @@ V12: Muscle & Fitness lagt til som inspirasjonskilde; egen bodybuilding-mal med 
 V13: Tungt-avhuking per sett, bekreftelse på lagring og eksplisitt anbefalt kg neste gang per øvelse. Tungt hindrer økning; under nedre repmål reduserer anbefaling. Trenings-/mat-/restitusjonsinformasjon. Eksisterende lokal lagring videreføres.
 
 V14: PB-seksjon med tidligere oppgitte 1RM og beste loggede sett. Automatisk vurdering av store vektøkninger (>15 %), høye reps, tunge sett og svært mange øvelser. Anbefaling for neste gang tar utgangspunkt i manuelt registrert arbeidsvekt og faktiske repetisjoner. Alle data lagres i samme lokale V6+ struktur; V4-migrering beholdes.
+
+V15: THOR-kalender med oppstart 28.12.2026, fotball mandag/onsdag, styremøte 18.01.2027, norske helligdager i 2027, morgentrening, 4 faste + 1 valgfri. Tidligere V14-funksjoner og lagringsnøkler beholdes. Ingen oppdiktet alderspercentil.
