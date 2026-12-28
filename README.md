@@ -13,3 +13,5 @@ V28: kalenderen viser valgte datoens treningskort under månedsvisningen, status
 V29: klebrig ukestripe øverst i dagsvisning og valgt kalenderdag. Viser korrekt programuke og mandag-søndag for valgt dato, med klikkbare dager.
 
 V30: Fjernet gjentatt motivasjonstekst fra ukeslinjen i dags- og kalendervisning. Beholder uke/programnavn og alle klikkbare dager.
+
+V31: Fjernet hele den ekstra ukesmenyen fra kalenderens dagsdetaljer og treningsvisningen. Ukeslinjen pa forsiden beholdes.
