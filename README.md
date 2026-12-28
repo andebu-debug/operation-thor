@@ -15,3 +15,5 @@ V29: klebrig ukestripe øverst i dagsvisning og valgt kalenderdag. Viser korrekt
 V30: Fjernet gjentatt motivasjonstekst fra ukeslinjen i dags- og kalendervisning. Beholder uke/programnavn og alle klikkbare dager.
 
 V31: Fjernet hele den ekstra ukesmenyen fra kalenderens dagsdetaljer og treningsvisningen. Ukeslinjen pa forsiden beholdes.
+
+V32: Ukeslinje kun inne i valgt treningsdag, med riktig uke, klikkbare dager og uten motivasjonstekst. Ingen ekstra linje under kalenderens dagkort.
