@@ -11,3 +11,5 @@ V10: fire originale programmaler inspirert av kategorier hos muscleandstrength.c
 V11: eget øvelsesbibliotek med over 50 engelske øvelsesnavn, originale komplette maler med vanligvis 5–6 øvelser per økt. Inspirasjonskilder: Muscle & Strength, Lift Vault, PureGym, Anytime Fitness, Gymshark, Darebee og Workoutgen. Ingen nettsidetekst eller tredjepartsprogrammer er kopiert.
 
 V12: Muscle & Fitness lagt til som inspirasjonskilde; egen bodybuilding-mal med seks øvelser per hovedøkt og prioritert skulder/arm-dag. Flere core-, skulder- og armøvelser i biblioteket. Kilde: https://www.muscleandfitness.com/ (ikke kopiert innhold).
+
+V13: Tungt-avhuking per sett, bekreftelse på lagring og eksplisitt anbefalt kg neste gang per øvelse. Tungt hindrer økning; under nedre repmål reduserer anbefaling. Trenings-/mat-/restitusjonsinformasjon. Eksisterende lokal lagring videreføres.
