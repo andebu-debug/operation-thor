@@ -1,18 +1,1 @@
-{
-  "name": "OPERATION THOR – Treningsdagbok",
-  "short_name": "THOR",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#0b1020",
-  "theme_color": "#0b1020",
-  "description": "12 ukers styrketrening og automatisk progresjon",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
-}
+{"name":"OPERATION THOR","short_name":"THOR","start_url":"./index.html","display":"standalone","background_color":"#101827","theme_color":"#101827"}
