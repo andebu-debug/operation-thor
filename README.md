@@ -2,3 +2,7 @@ OPERATION THOR V22. Basert på V21 fra bruker. Ny personlig forside med oransje/
 V23: redesign med kompakt mobilbredde, fast bunnmeny, program-rullegardin, fokus/hero-kort og oransje/svart tema. Ikke pikselidentisk med tredjepartsappen; ingen tredjepartsbilder kopiert.
 V24: hamburgermeny øverst til venstre i stedet for bunnmeny. Mobil layout strammet inn, treningssett mer tabell-lignende. Beholder V23-funksjoner og lagring.
 V25: valgt THOR-design fra forhåndsvisning: svart/oransje, hamburger, ukestripe, rullegardin, dagens økt, egen økt, kondisjon og fire fremgangskort med ekte loggtall. 82,5 kg er historisk oppgitt Bench Press PB.
+V26: dagens økt får grønn FERDIG I DAG-markering og knappen FERDIG – SE ØKT når alle planlagte øvelser har fullført og lagret sett. Vurderes på aktivt program, uke og dag; oppdateres umiddelbart etter lagring og ved neste dagsbytte.
+
+V27: Klikk kalenderdato -> Planlegg eller Start ny økt. Start setter i gang en varig veggklokkebasert timer; avslutning lagrer tid, og statistikk viser timer/minutter per valgt periode. Planlagte ukedagsøkter åpner THOR-programmet, andre datoer starter egen økt med øvelsesvelger. Tidslogg beholdes ved reload. Tid og loggede styrkesett er separate datasett.
+Ved retur til appen: aktiv timer vises som Fortsett-knapp på forsiden. Timer bruker klokkeslett og fortsetter ved skjermlås eller oppdatering av siden.
