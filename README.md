@@ -7,3 +7,5 @@ Nytt: øvelsesspesifikt bildesøk fra alle øvelsesnavn, også egendefinerte; ek
 **Begrensning:** Det finnes IKKE integrerte bilder for alle øvelser. Bildesøk åpner nettleser og krever nett. Ingen tredjepartsbilder kopiert uten lisens.
 
 Før oppdatering: Eksporter sikkerhetskopi fra Mine programmer. Last opp index.html, sw.js og manifest.webmanifest til samme GitHub Pages-repository, erstatt gamle filer. Ikke slett appen eller nettleserdata.
+
+V18: THOR BOOST-rapport etter lagring, med morgenmotivasjon, sett/reps/volum, egen vektutvikling i prosent, aldersrelaterte 1RM-nivåer fra Strength Level (ikke falske befolkningspersentiler), personlig push og kilde.
