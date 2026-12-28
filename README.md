@@ -7,3 +7,7 @@ V8 beholder programbibliotek, treningslogg, avhuking, inspirerende rapport, egne
 V9: forhåndsvisning av hele programmet før aktivering, med estimert økttid per dag inkludert oppvarming, settpauser og øvelsesbytter.
 
 V10: fire originale programmaler inspirert av kategorier hos muscleandstrength.com/workout-routines, med valg av 4–12 uker og forhåndsvisning. Ingen scraping, kopiering eller AI-backend. Tidligere lagring beholdes.
+
+V11: eget øvelsesbibliotek med over 50 engelske øvelsesnavn, originale komplette maler med vanligvis 5–6 øvelser per økt. Inspirasjonskilder: Muscle & Strength, Lift Vault, PureGym, Anytime Fitness, Gymshark, Darebee og Workoutgen. Ingen nettsidetekst eller tredjepartsprogrammer er kopiert.
+
+V12: Muscle & Fitness lagt til som inspirasjonskilde; egen bodybuilding-mal med seks øvelser per hovedøkt og prioritert skulder/arm-dag. Flere core-, skulder- og armøvelser i biblioteket. Kilde: https://www.muscleandfitness.com/ (ikke kopiert innhold).
